@@ -47,8 +47,16 @@
             color: #fff;
             text-decoration: none;
         }
-
         .school-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1a0dab;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        /* .school-logo {
             display: block;
             width: 210px;
             max-width: 35vw;
@@ -57,7 +65,7 @@
             padding: 4px 8px;
             border-radius: 8px;
             background: #fff;
-        }
+        } */
 
         .brand-title {
             display: block;
@@ -284,11 +292,12 @@
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="{% url 'student_list' %}">
-                <img
+                <span class="school-logo">JVY</span>
+                <!-- <img
                     class="school-logo"
                     src="{% static 'images/psu_logo.jpg' %}"
                     alt="Pangasinan State University logo"
-                >
+                > -->
                 <span>
                     <span class="brand-title">Records Management</span>
                     <span class="brand-subtitle">Students &amp; Teachers</span>
